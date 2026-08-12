@@ -1,4 +1,4 @@
-.PHONY: install brain-games build package-install
+.PHONY: install translate_app build package-install
 
 install:
 	uv sync

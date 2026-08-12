@@ -29,4 +29,4 @@ dev = [
 ]
 
 [project.scripts]
-translate = "translate_app.scripts.translate_app:main"
+translate = "translate_app.scripts.main:main"
