@@ -1,6 +1,8 @@
 .PHONY: install translate_app build package-install
 
 install:
+	uv sync --no-dev
+dev-install:
 	uv sync
 
 run-app:
